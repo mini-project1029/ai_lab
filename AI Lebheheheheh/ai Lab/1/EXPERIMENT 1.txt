@@ -1,0 +1,31 @@
+EXPERIMENT 1
+
+Aim:
+To write and execute a Prolog program to find the factorial of a given number using recursion.
+
+Theory:
+In this experiment, Prolog is used to calculate the factorial of a number.
+Factorial of a number N is the product of all positive integers from 1 to N.
+
+Example:
+4! = 4 × 3 × 2 × 1 = 24
+
+The factorial program in Prolog uses:
+
+Base case: factorial of 0 is 1
+Recursive case: factorial of N is N × factorial of (N−1)
+
+Prolog solves this by calling the rule until it reaches the base case and then returns the result.
+
+Code:
+
+factorial(0,1).
+
+factorial(N, Result):-
+    N > 0,
+    N1 is N - 1,
+    factorial(N1, Result1),
+    Result is N * Result1.
+
+Conclusion:
+This experiment uses recursion and logical rules to solve mathematical problems.

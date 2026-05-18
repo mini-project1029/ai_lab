@@ -1,0 +1,37 @@
+EXPERIMENT 3
+
+Aim:
+To write and execute Prolog program to reverse a list of numbers.
+
+Theory:
+In this experiment, Prolog is used to reverse a list.
+A list in Prolog is written inside square brackets.
+
+Example:
+[1,2,5] is a list of three numbers.
+
+The reverse program works using recursion:
+
+The base case says that the reverse of an empty list is an empty list.
+The recursive case splits the list into head (H) and tail (T).
+
+Head = first element
+Tail = remaining elements
+
+Prolog reverses the tail first and then adds the head at the end using append operation.
+
+This process repeats until the list becomes empty.
+Then Prolog combines the elements in reverse order.
+
+Reversing a list is a common operation in AI because lists are used to store and manage data.
+
+Code:
+
+reverse_list([], []).
+
+reverse_list([H|T], Reversed):-
+    reverse_list(T, ReversedTail),
+    append(ReversedTail, [H], Reversed).
+
+Conclusion:
+This experiment helped in understanding how lists can be split into head and tail and processed step by step to reverse a list.

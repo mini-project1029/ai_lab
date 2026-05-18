@@ -1,0 +1,23 @@
+EXPERIMENT 4
+
+Aim:
+To write a Python program to solve N Queen’s problem.
+
+Theory:
+The N Queens problem is a well-known problem in Artificial Intelligence and constraint satisfaction. The objective is to place N queens on an N×N chessboard such that no two queens attack each other.
+
+This means:
+
+No two queens should be in the same row.
+No two queens should be in the same column.
+No two queens should be on the same diagonal.
+
+In Python, the problem is solved using backtracking.
+The algorithm places queens row by row and checks whether the current position is safe before placing a queen.
+
+The solution is represented using a list where:
+
+The index represents the row number.
+The value represents the column position of the queen.
+
+The program recursively tries different positions until all queens are placed successfully.

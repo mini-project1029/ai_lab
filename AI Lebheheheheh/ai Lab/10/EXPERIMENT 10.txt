@@ -1,0 +1,35 @@
+EXPERIMENT 10
+
+Aim:
+Implement A* Search.
+
+Theory:
+A* Search is an informed search algorithm widely used in AI for pathfinding and graph traversal.
+It combines the advantages of both uniform cost search and greedy best first search.
+
+The algorithm uses an evaluation function:
+
+f(n)=g(n)+h(n)
+
+where:
+
+g(n) = cost from start node to current node
+h(n) = heuristic estimate from current node to goal
+
+A* selects the node with the lowest f(n) value for expansion.
+
+Algorithm:
+
+Initialize the open list with the start node.
+Initialize the closed list as empty.
+For the current node, calculate f(n)=g(n)+h(n).
+Select the node with the lowest f(n) from the open list.
+If it is the goal node, stop.
+Move the node to the closed list.
+Generate all neighboring nodes.
+Calculate their g(n), h(n), and f(n).
+Add them to the open list if not already evaluated.
+Repeat steps 4–9 until the goal is reached.
+
+Conclusion:
+A* Search efficiently finds the optimal path by combining actual cost and heuristic estimation.

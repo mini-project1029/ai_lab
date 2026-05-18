@@ -1,0 +1,65 @@
+from queue import PriorityQueue
+
+goal_state = [[1,2,3],
+              [4,5,6],
+              [7,8,0]]
+
+def misplaced_tiles(state):
+    count = 0
+    for i in range(3):
+        for j in range(3):
+            if state[i][j] != 0 and state[i][j] != goal_state[i][j]:
+                count += 1
+    return count
+
+def get_neighbors(state):
+    neighbors = []
+
+    x, y = [(ix, iy) for ix, row in enumerate(state)
+            for iy, val in enumerate(row) if val == 0][0]
+
+    moves = [(-1,0),(1,0),(0,-1),(0,1)]
+
+    for dx, dy in moves:
+        nx, ny = x + dx, y + dy
+
+        if 0 <= nx < 3 and 0 <= ny < 3:
+            new_state = [row[:] for row in state]
+
+            new_state[x][y], new_state[nx][ny] = \
+            new_state[nx][ny], new_state[x][y]
+
+            neighbors.append(new_state)
+
+    return neighbors
+
+def best_first_search(start):
+    pq = PriorityQueue()
+    pq.put((misplaced_tiles(start), start))
+
+    visited = []
+
+    while not pq.empty():
+        h, state = pq.get()
+
+        if state == goal_state:
+            return state
+
+        visited.append(state)
+
+        for neighbor in get_neighbors(state):
+            if neighbor not in visited:
+                pq.put((misplaced_tiles(neighbor), neighbor))
+
+    return None
+
+start_state = [[1,2,3],
+               [0,4,6],
+               [7,5,8]]
+
+result = best_first_search(start_state)
+
+print("Goal State Reached:")
+
+for row in result:
+    print(row)

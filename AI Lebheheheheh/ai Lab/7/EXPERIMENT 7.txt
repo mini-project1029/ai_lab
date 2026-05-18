@@ -1,0 +1,25 @@
+EXPERIMENT 7
+
+Aim:
+Solve 8-puzzle problem using Best First Search.
+
+Theory:
+The 8-puzzle problem is a classic problem in AI. It consists of a 3×3 grid with 8 numbered tiles and one empty space. The objective is to reach a goal state by sliding tiles into the empty space.
+
+Best First Search is used to solve this problem by selecting the most promising state based on a heuristic function.
+The heuristic function is usually based on Manhattan distance which estimates how far the current state is from the goal state.
+
+Algorithm:
+
+Define the initial state and goal state.
+Place the initial state in a priority queue.
+Calculate the heuristic value for the initial state.
+Remove the state with lowest value.
+If it matches the goal state, stop.
+Otherwise, generate all possible new states by moving the blank tile.
+Compute heuristic values for each new state.
+Add them to the priority queue.
+Repeat steps 4–8 until the goal state is reached.
+
+Conclusion:
+The 8-puzzle problem was solved using Best First Search by selecting states based on heuristic values to reach the goal efficiently.

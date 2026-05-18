@@ -1,0 +1,26 @@
+EXPERIMENT 6
+
+Aim:
+Solve any problem using Best First Search.
+
+Theory:
+Best First Search is an informed search algorithm used in AI. It selects the most promising node for expansion based on a heuristic function. The heuristic function estimates how close the node is to the goal.
+
+This algorithm uses a priority queue to choose the next node with the lowest heuristic value.
+It combines the advantages of both BFS and DFS.
+
+Best First Search is faster than uninformed search methods.
+
+Algorithm:
+
+Start with the initial node and place it in a priority queue.
+Assign a heuristic value to the node.
+Remove the node with the best (lowest) heuristic value.
+If it is the goal node, stop.
+Otherwise, expand the node and generate successors.
+Assign heuristic values to all successor nodes.
+Add them to the priority queue.
+Repeat steps 3–7 until the goal is found or the queue is empty.
+
+Conclusion:
+Best First Search efficiently finds a solution by selecting the most promising node using heuristic values.

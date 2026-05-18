@@ -1,0 +1,34 @@
+EXPERIMENT 5
+
+Aim:
+To solve any problem using depth first search and breadth first search.
+
+Theory:
+Depth First Search (DFS) and Breadth First Search (BFS) are important search algorithms used in AI for solving problems represented as graphs or trees.
+
+Depth First Search (DFS)
+
+DFS explores nodes by going as deep as possible along one branch before backtracking. It follows a stack-based approach (LIFO).
+
+Breadth First Search (BFS)
+
+BFS explores nodes level by level. It uses a queue-based approach (FIFO).
+
+Algorithm:
+
+Depth First Search (DFS)
+Start from the initial node.
+Mark the node as visited.
+Visit one unvisited adjacent node.
+Repeat steps 2–3 until no unvisited node is left.
+Backtrack to the previous node and continue.
+Stop when the goal node is found.
+Breadth First Search (BFS)
+Start from the initial node.
+Mark it in the queue and mark as visited.
+Remove a node from the queue.
+Add all unvisited adjacent nodes to the queue.
+Repeat steps 3–4 until the goal node is found.
+
+Conclusion:
+DFS and BFS are effective search techniques used for solving graph-based problems.

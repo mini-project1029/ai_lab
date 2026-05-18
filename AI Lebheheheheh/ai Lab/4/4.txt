@@ -1,0 +1,23 @@
+def safe(board, row, col):
+    for r in range(row):
+        c = board[r]
+
+        if c == col or abs(c - col) == abs(r - row):
+            return False
+
+    return True
+
+def solve(board, row, n):
+    if row == n:
+        print(board)
+        return
+
+    for col in range(n):
+        if safe(board, row, col):
+            board[row] = col
+            solve(board, row + 1, n)
+
+n = 4
+board = [-1] * n
+
+solve(board, 0, n)

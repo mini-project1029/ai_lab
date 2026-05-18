@@ -1,0 +1,28 @@
+def monkey_banana():
+
+    monkey_pos = "door"
+    box_pos = "window"
+    banana_pos = "middle"
+
+    on_box = False
+    has_banana = False
+
+    if monkey_pos != box_pos:
+        print("Monkey moves to box")
+        monkey_pos = box_pos
+
+    print("Monkey pushes box to banana position")
+    box_pos = banana_pos
+    monkey_pos = banana_pos
+
+    print("Monkey climbs on the box")
+    on_box = True
+
+    if on_box and monkey_pos == banana_pos:
+        print("Monkey grabs the banana")
+        has_banana = True
+
+    if has_banana:
+        print("Goal achieved: Monkey has the banana")
+
+monkey_banana()

@@ -1,0 +1,21 @@
+EXPERIMENT 9
+
+Aim:
+Solve Monkey Banana problem.
+
+Theory:
+The monkey banana problem is used to illustrate problem-solving using state space representation.
+In this problem, a monkey is in a room with a banana hanging from the ceiling and a box placed somewhere in the room. The monkey cannot reach the banana directly and must use the box to climb and get it.
+
+The problem is solved by representing states and applying appropriate actions to reach the goal state.
+
+Algorithm:
+
+Start with the initial state (monkey, box, banana position).
+If the monkey is not near the box, move towards the box.
+Push the box to the position under the banana.
+Climb onto the box and grab the banana.
+Stop when the monkey has the banana.
+
+Conclusion:
+The Monkey Banana problem demonstrates how a computer can solve step-by-step problems using logical actions. This problem helps in understanding how agents make decisions based on their environment and available resources.

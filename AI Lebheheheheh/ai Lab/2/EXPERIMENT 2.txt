@@ -1,0 +1,38 @@
+EXPERIMENT 2
+
+Aim:
+To write and execute a Prolog program to find the length of a list.
+
+Theory:
+In this experiment, Prolog is used to find the length of a list.
+A list in Prolog is a collection of elements written inside square brackets.
+
+Example:
+[1,2,3,4]
+
+It is a list of 4 elements.
+
+The program works using recursion:
+
+The base case says the length of an empty list is 0.
+The recursive case splits the list into head and tail.
+
+Example:
+
+[H|T]
+
+H = first element
+T = remaining list
+
+The size is calculated as 1 + length of the tail.
+
+Code:
+
+len([],0).
+
+len([_|T],Len):-
+    len(T,Len1),
+    Len is Len1 + 1.
+
+Conclusion:
+This experiment helped in learning how to find the length of a list using base case and recursive rule.
